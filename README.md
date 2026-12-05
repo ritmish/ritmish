@@ -1,16 +1,41 @@
-## Hi there 👋
+👋 Hi, I'm Ritesh Raj
 
-<!--
-**ritmish/ritmish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently pursuing Bachelor of Computer Applications (BCA) at R.D.S. College, Muzaffarpur, affiliated with Babasaheb Bhimrao Ambedkar Bihar University.
+
+I'm passionate about programming, technology and software development. I enjoy exploring new technologies and building practical projects.
+
+💻 Technical Skills
+
+- Programming Languages: C, C++, Java, Python
+- Web Technologies: HTML, CSS, JavaScript
+- Database: SQL, MySQL
+- Tools: Git, GitHub, VS Code
+- Other Skills: MS Office
+
+🚀 Featured Project
+
+Gemini AI Inspired Feedback Page
+
+- Developed a web-based feedback page.
+- Technologies: HTML, CSS, JavaScript, Python and JSON.
+- Live Demo: "View Project" (https://gemini-feedback.onrender.com/project_gemini.html)
+- Source Code: "GitHub Repository" (https://github.com/ritmish/gemini-feedback)
+
+🎯 Currently
+
+- Strengthening my programming skills.
+- Exploring software and web development.
+- Building practical projects.
+- Looking for IT internship opportunities.
+
+🤝 Connect With Me
+
+- GitHub: "@ritmish" (https://github.com/ritmish)
+
+---
+
+⭐ Learning, Building and Growing Every Day!
